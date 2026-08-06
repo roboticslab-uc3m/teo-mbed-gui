@@ -1,8 +1,12 @@
 * text=auto
 *.md text
-*.json text
+*.txt text
 *.py text
-*.h test
+*.h text
 *.hpp text
 *.cpp text
-*.lib text
+*.s text
+*.xml text
+*.xsd text
+*.ttf binary
+*.png binary
