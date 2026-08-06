@@ -1,0 +1,8 @@
+* text=auto
+*.md text
+*.json text
+*.py text
+*.h test
+*.hpp text
+*.cpp text
+*.lib text
