@@ -28,7 +28,7 @@ PART_PORTS = {
     5: "/teoSim/rightLeg",
 }
 
-#nombre para el remote_controlboard en YARP
+#nombre para el controlBoard_nwc_yarp en YARP
 LOCAL_PREFIX = "/teo_bridge"
 
 # modos de los joints desde MBED hacia YARP
@@ -78,7 +78,7 @@ class PartDriver:
 
         # configurar y abrir YARP
         options = yarp.Property()
-        options.put("device", "remote_controlboard")
+        options.put("device", "controlBoard_nwc_yarp")
         options.put("remote", remote_port)
         options.put("local",  f"{local_prefix}/part{part_id}")
 
